@@ -30,10 +30,6 @@ Hello! Welcome to my homepage. I’m **Zhongqi Wang (王中琦)**, a Fourth-year
 
 - _2025.02_: &nbsp; 🎉🎉: One paper on model evaluation is accepted by ICLR 2025.
 
-- _2024.12_: &nbsp; I received the Huawei Master Scholarship in 2024.
-
-- _2024.06_: &nbsp; 🎉🎉: One paper on backdoor defense is accepted by ECCV 2024.
-
 # 📝 Publications
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TIFS</div><img src='images/TwT.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -163,3 +159,6 @@ Invited reviewer for:
   - IEEE Transactions on Information Forensics and Security (TIFS)
   - IEEE Transactions on Dependable and Secure Computing (TDSC)
   - International Journal of Computer Vision (IJCV)
+ 
+- Conference
+  - International Conference of Learning Representation (ICLR)
