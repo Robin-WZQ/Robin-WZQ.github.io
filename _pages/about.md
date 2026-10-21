@@ -158,6 +158,7 @@ Invited reviewer for:
 - Journal
   - IEEE Transactions on Information Forensics and Security (TIFS)
   - IEEE Transactions on Dependable and Secure Computing (TDSC)
+  - IEEE Transactions on Image Processing (TIP)
   - International Journal of Computer Vision (IJCV)
  
 - Conference
