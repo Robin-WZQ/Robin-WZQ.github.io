@@ -17,6 +17,7 @@ redirect_from:
 Hello! Welcome to my homepage. I’m **Zhongqi Wang (王中琦)**, a Fourth-year PhD candidate with the Institute of Computing Technology (ICT), Chinese Academy of Sciences (CAS), where I’m affiliated with the [Visual Information Processing and Learning (VIPL)](http://vipl.ict.ac.cn/en/index.html) research group. I’m also a student of the [State Key Laboratory of AI Safety](https://klais.ict.ac.cn). I’m honored to conduct my research under the supervision of Prof. [Shiguang Shan](https://vipl.ict.ac.cn/people/~sgshan) and work closely with Prof. [Jie Zhang](https://vipl.ict.ac.cn/people/jzhang/) and Prof. [Xilin Chen](https://vipl.ict.ac.cn/people/xlchen/). My research interests cover computer vision, pattern recognition, machine learning, particularly include backdoor attacks and defenses, model evaluation, AI safety and trustworthiness. For more detailed information please refer to my Curriculum Vitae (CV) at [here](https://github.com/Robin-WZQ/Robin-WZQ.github.io/blob/main/docs/CV-Zhongqi_Wang.pdf). 
 
 # 🔥 News
+- _2026.12_: &nbsp; 🥇: Get the first place in RoboWorld Challenge of NeurIPS 2026.
 
 - _2026.07_: &nbsp; Holding a competition on model-level backdoor scanning and target recovery. [[website](https://www.codabench.org/competitions/17511/#/results-tab)]
 
@@ -131,6 +132,7 @@ including GPT-4o and Gemini-1.5-Pro.
 
 # 🏅 Honors and Awards
 
+- _2026_ Championship Award in NeurIPS RoboWorld Challenge 2026.
 - _2026_ Outstanding Merit Student for the University of Chinese Academy of Sciences.
 - _2026_ Championship Award in IEEE SaTML Anti-BAD Challenge.
 - _2025_ National Scholarship for Master Students.
